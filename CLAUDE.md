@@ -76,6 +76,7 @@ For new articles, also set `datePublished` in the schema markup.
 - **GA4:** property `520597758` ("Ideal Customer Profile", tag `G-H9N756LLXH` on every page). Enhanced measurement already logs every outbound click as `click` with the full `linkUrl`, so the `utm_campaign` on each CTA shows which placement was clicked. No custom click events needed. Read it from Charlie: `scripts/ga4.py report --property 520597758 --dims linkUrl --metrics eventCount --event click --days 28`.
 - **Search Console:** `scripts/gsc.py ... --site sc-domain:idealcustomerprofile.com --key secrets/charlie-mcp-702b3e25b2a1.json`.
 - **Ahrefs Web Analytics:** project `9355843`.
+- **After every ship that changes content:** from Charlie, `scripts/gsc.py submit-sitemap --site sc-domain:idealcustomerprofile.com --sitemap https://www.idealcustomerprofile.com/sitemap.xml` (Google) and `scripts/indexnow.py www.idealcustomerprofile.com <changed URLs>` (Bing and other IndexNow engines). The IndexNow key file is `6e58c37fcf2810cceae6f9a25f3ad85a.txt` at the repo root; don't delete it. Google has no API for "Request Indexing"; use the Search Console button for one urgent page.
 
 ## LLM/SEO/AEO Reference
 
