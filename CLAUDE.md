@@ -65,6 +65,12 @@ For new articles, also set `datePublished` in the schema markup.
 - **Table of Contents sidebar** (line ~351): Desktop-only with scroll-spy highlighting
 - **Exit intent modal** (lines ~908-956): Shows on mouse leave (desktop only)
 
+## Analytics
+
+- **GA4:** property `520597758` ("Ideal Customer Profile", tag `G-H9N756LLXH` on every page). Enhanced measurement already logs every outbound click as `click` with the full `linkUrl`, so the `utm_campaign` on each CTA shows which placement was clicked. No custom click events needed. Read it from Charlie: `scripts/ga4.py report --property 520597758 --dims linkUrl --metrics eventCount --event click --days 28`.
+- **Search Console:** `scripts/gsc.py ... --site sc-domain:idealcustomerprofile.com --key secrets/charlie-mcp-702b3e25b2a1.json`.
+- **Ahrefs Web Analytics:** project `9355843`.
+
 ## LLM/SEO/AEO Reference
 
 For guidance on LLM optimization, SEO, and Answer Engine Optimization, reference the expert agent at:
